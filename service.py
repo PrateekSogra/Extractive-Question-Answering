@@ -10,6 +10,7 @@ class NeuralSearcher:
         self.qdrant_client = QdrantClient("http://localhost:6333")
 
 
+
 def search(self, text: str):
         vector = self.model.encode(text).tolist()
 
